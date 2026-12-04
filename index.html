@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ä¸ªäººä¸»é¡µ - ä¸€å¥è¯ç®€ä»‹å ä½" />
+  <title>ä½ çš„åå­— Â· ä¸ªäººä¸»é¡µ</title>
+  <style>
+    /* ===== è®¾è®¡å˜é‡ï¼šæ”¹è¿™é‡Œå°±èƒ½æ•´ä½“æ¢é£æ ¼ ===== */
+    :root {
+      --bg: #0b1020;
+      --bg-soft: #131a30;
+      --card: rgba(255, 255, 255, 0.055);
+      --card-border: rgba(255, 255, 255, 0.12);
+      --text: #eef2ff;
+      --text-dim: #a6b0cd;
+      --accent: #6d8bff;
+      --accent-2: #4ee1c1;
+      --radius: 18px;
+      --maxw: 720px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI‹”[™Ñ˜[™ÈĞÈ‹ˆ’\˜YÚ[›ÈØ[œÈĞˆ‹“ZXÜ›ÜÛÙXRZH‹’[™]XØH™]YH‹\šX[Ø[œË\Ù\šYÂˆB‚ˆ
+ˆÈ›Ş\Ú^š[™Îˆ›Ü™\‹X›ŞÈB‚ˆ[›ÙHÈZYÚˆL	NÈB‚ˆ›ÙHÂˆX\™Ú[ˆÂˆY[™ÎˆÂˆ›ÛY˜[Z[Nˆ˜\ŠKY›Û
+NÂˆÛÛÜˆ˜\ŠK]^
+NÂˆ˜XÚÙÜ›İ[™XÛÛÜˆ˜\ŠKX™ÊNÂˆ˜XÚÙÜ›İ[™Z[XYÙN‚ˆ˜YX[YÜ˜YY[
+LLŒ]L‰HN	K™Ø˜JLKLÎKMKŒ
+K˜[œÜ\™[Œ‰JKˆ˜YX[YÜ˜YY[
+ÍŒŒ]L‰H‰K™Ø˜JÎŒKNLËŒN
+K˜[œÜ\™[Œ	JKˆ˜YX[YÜ˜YY[
+ÌL]L	HL	K™Ø˜JLÎKL‹‹ŒŒ
+K˜[œÜ\™[IJNÂˆ˜XÚÙÜ›İ[™X]XÚY[ˆš^YÂˆ]ÙXšÚ]Y›Û\Û[Ûİ[™Îˆ[X[X\ÙYÂˆ[™KZZYÚˆKÎÂˆ\Ü^Nˆ›^Âˆ›^Y\™Xİ[ÛˆÛÛ[[ÂˆZ[‹ZZYÚˆL	NÂˆB‚ˆÊˆ9cbº`#ù¦#¹ïdy¨/
+‹Âˆ›ÙN˜™Y›Ü™HÂˆÛÛ[ˆˆÂˆÜÚ][Ûˆš^YÂˆ[œÙ]ˆÂˆÚ[\‹Y]™[Îˆ›Û™NÂˆ˜XÚÙÜ›İ[™Z[XYÙN‚ˆ[™X\‹YÜ˜YY[
+™Ø˜JMKMKMKŒ
+H\˜[œÜ\™[\
+Kˆ[™X\‹YÜ˜YY[
+LYË™Ø˜JMKMKMKŒ
+H\˜[œÜ\™[\
+NÂˆ˜XÚÙÜ›İ[™\Ú^™NˆÂˆX\ÚËZ[XYÙNˆ˜YX[YÜ˜YY[
+Ú\˜ÛH]L	HÌ	KÌ	K˜[œÜ\™[Î	JNÂˆ]ÙXšÚ][X\ÚËZ[XYÙNˆ˜YX[YÜ˜YY[
+Ú\˜ÛH]L	HÌ	KÌ	K˜[œÜ\™[Î	JNÂˆ‹Z[™^ˆÂˆB‚ˆÜ˜\ÂˆÜÚ][Ûˆ™[]]™NÂˆ‹Z[™^ˆNÂˆÚYˆL	NÂˆX^]ÚYˆ˜\ŠK[X^ÊNÂˆX\™Ú[ˆ]]ÎÂˆY[™ÎˆÛ[\
+]ËMœ
+HÛ[\
+Œ]ËÌœ
+HÌœÂˆ›^ˆH]]ÎÂˆ\Ü^Nˆ›^Âˆ›^Y\™Xİ[ÛˆÛÛ[[Âˆ\İYKXÛÛ[ˆÙ[\ÂˆB‚ˆÊˆOOOOH9i-9`ãÈOOOOH
+‹Âˆ˜]˜]\ˆÂˆÚYˆÛ[\
+ÍœNËMœ
+NÂˆZYÚˆÛ[\
+ÍœNËMœ
+NÂˆ›Ü™\‹\˜Y]\ÎˆL	NÂˆ\Ü^NˆÜšYÂˆXÙKZ][\ÎˆÙ[\Âˆ›Û\Ú^™NˆÛ[\
+ËÍœ
+NÂˆ›Û]ÙZYÚˆÌÂˆ]\‹\ÜXÚ[™Îˆ\ÂˆÛÛÜˆÌŒLŒÂˆ˜XÚÙÜ›İ[™ˆ[™X\‹YÜ˜YY[
+MYË˜\ŠKXXØÙ[LŠK˜\ŠKXXØÙ[
+JNÂˆ›Ş\ÚYİÎˆLœ™Ø˜JLKLÎKMKŒÍJNÂˆX\™Ú[‹X›İÛNˆŒœÂˆ\Ù\‹\Ù[Xİˆ›Û™NÂˆB‚ˆÊˆOOOOH9¥¡ù§+OOOOH
+‹Âˆ›˜[YHÂˆ›Û\Ú^™NˆÛ[\
+ÌËËœ
+NÂˆ[™KZZYÚˆKŒÂˆX\™Ú[ˆMÂˆ›Û]ÙZYÚˆÌÂˆ]\‹\ÜXÚ[™ÎˆL\Âˆ˜XÚÙÜ›İ[™ˆ[™X\‹YÜ˜YY[
+LYËÙ™™™™™ˆN	KØXÍ™™ˆŒ‰K˜\ŠKXXØÙ[LŠHL	JNÂˆ]ÙXšÚ]X˜XÚÙÜ›İ[™XÛ\ˆ^Âˆ˜XÚÙÜ›İ[™XÛ\ˆ^Âˆ]ÙXšÚ]]^Yš[XÛÛÜˆ˜[œÜ\™[ÂˆÛÜ™Xœ™XZÎˆœ™XZË]ÛÜ™ÂˆB‚ˆYÛ[™HÂˆX\™Ú[ˆÂˆ›Û\Ú^™NˆÛ[\
+M\Ë]ËMË\
+NÂˆÛÛÜˆ˜\ŠK]^Y[JNÂˆX^]ÚYˆ˜ÚÂˆB‚ˆ™]šY\ˆÂˆZYÚˆ\Âˆ˜XÚÙÜ›İ[™ˆ[™X\‹YÜ˜YY[
+LYË˜\ŠKXØ\™X›Ü™\ŠK˜[œÜ\™[
+NÂˆX\™Ú[ˆÌœÌÂˆ›Ü™\ˆÂˆB‚ˆœÙXİ[Û‹[X™[Âˆ›Û\Ú^™NˆLœÂˆ]\‹\ÜXÚ[™ÎˆŒM™[NÂˆ^]˜[œÙ›Ü›Nˆ\\˜Ø\ÙNÂˆÛÛÜˆ˜\ŠK]^Y[JNÂˆX\™Ú[ˆMÂˆ›Û]ÙZYÚˆŒÂˆB‚ˆÊˆOOOOH:dï¹£©ychyâaÈOOOOH
+‹Âˆ›[šÜÈÂˆ\Ü^NˆÜšYÂˆÜšY][\]KXÛÛ[[œÎˆ™\X]
+]]ËYš]Z[›X^
+ŒYœŠJNÂˆØ\ˆMÂˆ\İ\İ[Nˆ›Û™NÂˆY[™ÎˆÂˆX\™Ú[ˆÂˆB‚ˆ›[šÜÈHÂˆ\Ü^Nˆ›^Âˆ[YÛ‹Z][\ÎˆÙ[\ÂˆØ\ˆLÜÂˆY[™ÎˆMœNÂˆ›Ü™\‹\˜Y]\Îˆ˜\ŠK\˜Y]\ÊNÂˆ˜XÚÙÜ›İ[™ˆ˜\ŠKXØ\™
+NÂˆ›Ü™\ˆ\ÛÛY˜\ŠKXØ\™X›Ü™\ŠNÂˆÛÛÜˆ˜\ŠK]^
+NÂˆ^YXÛÜ˜][Ûˆ›Û™NÂˆ˜XÚÙ›ÜYš[\ˆ›\ŠL
+NÂˆ]ÙXšÚ]X˜XÚÙ›ÜYš[\ˆ›\ŠL
+NÂˆ˜[œÚ][Ûˆ˜[œÙ›Ü›HŒŒœÈX\ÙK›Ü™\‹XÛÛÜˆŒŒœÈX\ÙKˆ˜XÚÙÜ›İ[™ŒŒœÈX\ÙK›Ş\ÚYİÈŒŒœÈX\ÙNÂˆÚ[XÚ[™ÙNˆ˜[œÙ›Ü›NÂˆB‚ˆ›[šÜÈNšİ™\‹ˆ›[šÜÈN™›Øİ\Ë]š\ÚX›HÂˆ˜[œÙ›Ü›Nˆ˜[œÛ]VJLÜ
+NÂˆ›Ü™\‹XÛÛÜˆ™Ø˜JLKLÎKMKMJNÂˆ˜XÚÙÜ›İ[™ˆ™Ø˜JLKLÎKMKŒLŠNÂˆ›Ş\ÚYİÎˆMÍ™Ø˜JKMÌ‹JNÂˆİ][™Nˆ›Û™NÂˆB‚ˆ›[šÜÈN˜Xİ]™HÈ˜[œÙ›Ü›Nˆ˜[œÛ]VJL\
+NÈB‚ˆÊˆ9a¡z e SVG å›¾æ ‡ï¼ˆä¸ä¾èµ–ä»»ä½•å¤–éƒ¨èµ„æºï¼‰ */
+    .ico {
+      flex: 0 0 auto;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .ico svg {
+      width: 18px;
+      height: 18px;
+      stroke: var(--accent-2);
+      stroke-width: 1.7;
+      fill: none;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .link-text { min-width: 0; }
+
+    .link-title {
+      display: block;
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.4;
+    }
+
+    .link-sub {
+      display: block;
+      font-size: 12.5px;
+      color: var(--text-dim);
+      line-height: 1.5;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    /* ===== é¡µè„š ===== */
+    footer {
+      position: relative;
+      z-index: 1;
+      flex-shrink: 0;
+      width: 100%;
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 22px clamp(20px, 5vw, 32px) 30px;
+      font-size: 13px;
+      color: var(--text-dim);
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    footer .sep { opacity: 0.45; margin: 0 8px; }
+
+    /* ===== å†…å®¹å‡ºç°åŠ¨ç”»ï¼ˆæ—  JS ä¾èµ–ï¼‰ ===== */
+    @keyframes rise {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .wrap > * { animation: rise 0.62s cubic-bezier(0.22, 1, 0.36, 1) both; }
+    .wrap > *:nth-child(2) { animation-delay: 0.06s; }
+    .wrap > *:nth-child(3) { animation-delay: 0.12s; }
+    .wrap > *:nth-child(4) { animation-delay: 0.18s; }
+    .wrap > *:nth-child(5) { animation-delay: 0.24s; }
+    .wrap > *:nth-child(6) { animation-delay: 0.30s; }
+    .wrap > *:nth-child(7) { animation-delay: 0.36s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .wrap > * { animation: none; }
+      .links a { transition: none; }
+    }
+
+    /* ===== ç§»åŠ¨ç«¯é€‚é… ===== */
+    @media (max-width: 560px) {
+      .links { grid-template-columns: 1fr; }
+      .wrap { justify-content: flex-start; padding-top: clamp(36px, 12vw, 56px); }
+      .divider { margin: 26px 0 24px; }
+      body { background-attachment: scroll; }
+    }
+
+    /* æµ…è‰²ä¸»é¢˜åå¥½ */
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f5f7fc;
+        --card: rgba(255, 255, 255, 0.78);
+        --card-border: rgba(16, 24, 48, 0.10);
+        --text: #12172a;
+        --text-dim: #5b6584;
+      }
+      body {
+        background-image:
+          radial-gradient(900px 520px at 12% -8%, rgba(109, 139, 255, 0.20), transparent 62%),
+          radial-gradient(760px 460px at 92% 6%, rgba(78, 225, 193, 0.16), transparent 60%),
+          radial-gradient(700px 500px at 50% 108%, rgba(139, 92, 246, 0.14), transparent 65%);
+      }
+      body::before {
+        background-image:
+          linear-gradient(rgba(16, 24, 48, 0.035) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(16, 24, 48, 0.035) 1px, transparent 1px);
+      }
+      .name {
+        background: linear-gradient(100deg, #12172a 12%, #3d4f9e 60%, #16a08b 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      .ico { background: rgba(16, 24, 48, 0.05); }
+      .ico svg { stroke: #2f6fbb; }
+      .links a:hover, .links a:focus-visible {
+        background: rgba(109, 139, 255, 0.16);
+        box-shadow: 0 14px 30px rgba(30, 48, 110, 0.14);
+      }
+      footer { border-top-color: rgba(16, 24, 48, 0.09); }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <!-- å¤´åƒå ä½ï¼šå¯æ›¿æ¢ä¸º <img src="avatar.png" alt="å¤´åƒ" class="avatar"> -->
+    <div class="avatar" aria-hidden="true">ä½ </div>
+
+    <!-- ===== å§“åå ä½ ===== -->
+    <h1 class="name">ä½ çš„åå­—</h1>
+
+    <!-- ===== ä¸€å¥è¯ç®€ä»‹å ä½ ===== -->
+    <p class="tagline">
+      ä¸€å¥è¯ä»‹ç»ä½ è‡ªå·±ï¼Œä¾‹å¦‚ï¼šå‰ç«¯å¼€å‘è€… / ç‹¬ç«‹åˆ›ä½œè€…ï¼Œå–œæ¬¢æŠŠå¤æ‚çš„äº‹æƒ…åšå¾—ç®€å•ã€‚
+    </p>
+
+    <hr class="divider" />
+
+    <!-- ===== ç¤¾äº¤ / é¡¹ç›®é“¾æ¥å ä½ ===== -->
+    <p class="section-label">æ‰¾åˆ°æˆ‘</p>
+    <ul class="links">
+      <li>
+        <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M9 19c-4.3 1.3-4.3-2.1-6-2.5m12 5v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 18.9 4a4.9 4.9 0 0 0-.1-3.6s-1.1-.3-3.7 1.4a12.6 12.6 0 0 0-6.6 0C5.9.1 4.8.4 4.8.4A4.9 4.9 0 0 0 4.7 4a5.2 5.2 0 0 0-1.4 3.7c0 5.1 3.2 6.4 6.2 6.7a3.4 3.4 0 0 0-.9 2.6V21"/></svg>
+          </span>
+          <span class="link-text">
+            <span class="link-title">GitHub</span>
+            <span class="link-sub">github.com/your-username</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="mailto:you@example.com">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>
+          </span>
+          <span class="link-text">
+            <span class="link-title">é‚®ç®±</span>
+            <span class="link-sub">you@example.com</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="#" target="_blank" rel="noopener noreferrer">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M7 3.5h7.5L19 8v12.5H7z"/><path d="M14 3.5V8h4.5"/><path d="M10 13h6M10 17h4"/></svg>
+          </span>
+          <span class="link-text">
+            <span class="link-title">é¡¹ç›®ä½œå“é›†</span>
+            <span class="link-sub">é“¾æ¥å ä½ï¼Œæ›¿æ¢ä¸ºä½ çš„é¡¹ç›®åœ°å€</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a href="#" target="_blank" rel="noopener noreferrer">
+          <span class="ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M3.5 6.5h6l1.8 2.2h9.2v10.3H3.5z"/><path d="M3.5 6.5V4.5h6"/></svg>
+          </span>
+          <span class="link-text">
+            <span class="link-title">åšå®¢ / ç¬”è®°</span>
+            <span class="link-sub">é“¾æ¥å ä½ï¼Œæ›¿æ¢ä¸ºä½ çš„ç«™ç‚¹åœ°å€</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+  <footer>
+    <span>Â© <span id="y">2026</span> ä½ çš„åå­—</span>
+    <span class="sep">Â·</span>
+    <span>ç”¨çº¯ HTML ä¸ CSS æ‰‹å†™</span>
+  </footer>
+
+  <script>
+    // è‡ªåŠ¨æ›´æ–°é¡µè„šå¹´ä»½ï¼›ä¸ä¾èµ–ä»»ä½•å¤–éƒ¨åº“
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
